@@ -348,6 +348,7 @@ dependencies = [
     { name = "pdf2image" },
     { name = "pillow" },
     { name = "tqdm" },
+    { name = "zip-files" },
 ]
 
 [package.metadata]
@@ -357,4 +358,17 @@ requires-dist = [
     { name = "pdf2image", specifier = ">=1.17.1" },
     { name = "pillow", specifier = ">=13.0.0" },
     { name = "tqdm", specifier = ">=4.70.2" },
+    { name = "zip-files", specifier = ">=0.4.1" },
+]
+
+[[package]]
+name = "zip-files"
+version = "0.4.1"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "click" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/57/32/f1c1ff96aa74a664a99abf18202a36cab61d981d14d72760e5fe8344cd81/zip_files-0.4.1.tar.gz", hash = "sha256:fc797a78b92d44f9c5e740896771f12d41d240f47f8b185321d4a3766847dc97", size = 43538, upload-time = "2021-04-21T17:25:18.712Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/d1/cd/ac639dba1ce48dc465e44dcd98a68d1c53743da7687345f2b494d1ac5ae7/zip_files-0.4.1-py3-none-any.whl", hash = "sha256:d94dd40c5abd01666668c62931a23f2c800601170e7b3d5ba5d309bd70f5bcab", size = 12838, upload-time = "2021-04-21T17:25:17.351Z" },
 ]
