@@ -9,6 +9,8 @@ dependencies = [
     "huggingface-hub>=2.8.0",
     "pdf2image>=1.17.1",
     "pillow>=13.0.0",
+    "pydantic-settings>=2.16.4",
     "tqdm>=4.70.2",
+    "transformers>=5.27.1",
     "zip-files>=0.4.1",
 ]

@@ -4,9 +4,13 @@ from pathlib import Path
 
 from huggingface_hub import snapshot_download
 from zipfile import ZipFile
+from config import get_settings
 
 
-def download_arabic_legal_documents(save_path: Path = Path("./data/arabic-legal-documents-data")):
+def download_arabic_legal_documents():
+    
+    settings = get_settings()
+    save_path: Path = Path("./data/arabic-legal-documents-data")
     repo_id = "bakrianoo/arabic-legal-documents-ocr-1.0"
     
     # downloading only the dataset "only `/data` directory" from repo
